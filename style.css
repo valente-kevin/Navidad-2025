@@ -1,0 +1,186 @@
+:root{
+    --bg-color:#a22;
+    --contenido-fondo: #aaaa;
+    --text: #fff;
+    --text-red: #a12;
+}
+*{
+    box-sizing: border-box;
+}
+body,header,ul,li{
+    margin: 0;
+    padding: 0;
+}
+body{
+    position: relative;
+}
+.contenedor-fondo{
+    width:100dvw;
+    height: 100dvh;
+    display: grid;
+    grid-template-columns: 2rem 2rem 2rem 2rem 2rem;
+    gap: 10rem;
+    background-color: var(--bg-color);
+    overflow: hidden;
+    user-select: none;
+    z-index: -1;
+}
+.fondo{
+    width: 1rem;
+    height: 1rem;
+    background-image: url(imagenes/fondo.png);
+    background-size: cover;
+    background-position: center;
+    margin-top: 2rem;
+    filter: invert(100%);
+    z-index: 10;
+}
+
+.fondo:nth-child(2n){
+    width: 3rem;
+    height: 3rem;
+    margin-top: -5rem;
+}
+
+
+.crecedor{
+    width: 100dvw;
+    height: 100dvh;
+    background-color: transparent;
+    z-index: 10;
+    position: absolute;
+    user-select: none;
+}
+/*------seccion de contenido----*/
+.contenido{
+    position: absolute;
+    width: 100dvw;
+    height: 100dvh;
+    overflow: auto;
+    z-index: 20;
+    display: flex;
+    flex-direction: column;
+}
+.header{
+    background-color: #000a;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    height: 1rem;
+    overflow: hidden;
+}
+.lista{
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+}
+.lista li{
+    list-style: none;
+    text-align: center;
+}
+.lista a{
+    text-decoration: none;
+    color: var(--text);
+    padding: 0.5rem;
+}
+
+.presentacion{
+    color: var(--text);
+    margin: 1rem auto;
+    text-align: center;
+}
+
+.contenedor-img{
+    margin: 10px auto;
+    width: 100%;
+}
+.img{
+    width: 50%;
+    margin: auto;
+    border-radius: 5px;
+}
+.img img{
+    width: 100%;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+/*-------Resetas----*/
+section{
+    width: 100%;
+    background-color: #0005;
+}
+/*-----------recetas para emprender o sorprender----------*/
+.contenedor-recetas{
+    width: 100%;
+    gap: 1rem;
+}
+.presentacion{
+    color: var(--text);
+}
+.recetas{
+    background-color: #0008;
+    height: fit-content;
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 0.90rem;
+    border-radius: 10px;
+    align-items: center;
+    box-shadow: 0px 0px 5px #fff;
+}
+.recetas-img{
+    width: 55%;
+    height: 100%;
+    overflow: hidden;
+}
+.recetas-img img{
+    width: 200px;
+    height: 100%;
+    object-fit: cover;
+}
+.sobre-recetas{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: fit-content;
+    color: var(--text);
+}
+.sobre-recetas h3{
+    margin: 0;
+    color: #f00;
+    font-size: 1.2rem;
+    font-weight: 900;
+    font-family: sans-serif,monospace,arial;
+    text-align: center;
+}
+.sobre-recetas p{
+    font-size: 1.2rem;
+    margin-bottom: 3px;
+}
+.sobre-recetas a{
+    text-decoration: none;
+    background-color: #3a4;
+    margin: 0;
+    padding: 0.5rem;
+    color: var(--text);
+    border-radius: 10px;
+}
+.sobre-recetas a:hover{
+    text-decoration: underline;
+    opacity: 0.7;
+}
+
+@media (min-width:600px) {
+    .lista{
+        width: 70%;
+    }
+    .contenedor-recetas{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+    .lista a:hover{
+        background-color: #a12a;
+        border-radius: 15px;
+    }
+}
